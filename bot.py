@@ -41,7 +41,9 @@ def _resolve_telegram_creds():
         "Ensure TELEGRAM_BOT_TOKEN is a bot token and OTP_GROUP_ID is a numeric group ID."
     )
 
-BOT_TOKEN, OTP_GROUP_ID = _resolve_telegram_creds()
+BOT_TOKEN = "8039092949:AAELNeTiQNmWb7bUvbZOvfkpVMPH4z9udA..." 
+OTP_GROUP_ID = -1003786953166
+
 
 POLL_INTERVAL  = 5    # seconds between polls
 
