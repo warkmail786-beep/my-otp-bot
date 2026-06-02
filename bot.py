@@ -22,8 +22,8 @@ logger = logging.getLogger(__name__)
 # ─── Credentials ────────────────────────────────────────────────────────────
 
 def _resolve_telegram_creds():
-    val_a = os.environ.get("TELEGRAM_BOT_TOKEN", "")
-    val_b = os.environ.get("OTP_GROUP_ID", "")
+    val_a = os.environ.get("8039092949:AAELNeTiQNmwVb7bUvbZ0vfkpVMPH4z9uqk", "")
+    val_b = os.environ.get("-1003786953166", "")
 
     def is_token(v):
         return bool(re.match(r"^\d+:[A-Za-z0-9_\-]{30,}$", v))
