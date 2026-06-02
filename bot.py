@@ -21,29 +21,9 @@ logger = logging.getLogger(__name__)
 
 # ─── Credentials ────────────────────────────────────────────────────────────
 
-def _resolve_telegram_creds():
-    val_a = os.environ.get("8039092949:AAELNeTiQNmwVb7bUvbZ0vfkpVMPH4z9uqk", "")
-    val_b = os.environ.get("-1003786953166", "")
-
-    def is_token(v):
-        return bool(re.match(r"^\d+:[A-Za-z0-9_\-]{30,}$", v))
-
-    def is_group_id(v):
-        return v.lstrip("-").isdigit()
-
-    if is_token(val_a) and is_group_id(val_b):
-        return val_a, int(val_b)
-    elif is_token(val_b) and is_group_id(val_a):
-        logger.warning("TELEGRAM_BOT_TOKEN and OTP_GROUP_ID appear swapped — auto-correcting.")
-        return val_b, int(val_a)
-    raise ValueError(
-        "Cannot resolve Telegram credentials. "
-        "Ensure TELEGRAM_BOT_TOKEN is a bot token and OTP_GROUP_ID is a numeric group ID."
-    )
-
-BOT_TOKEN = "8039092949:AAELNeTiQNmWb7bUvbZOvfkpVMPH4z9udA..." 
+# --- Credentials ---
+BOT_TOKEN = "8039092949:AAELNeTiQNmwVb7bUvbZ0vfkpVMPH4z9uqk" # (আপনার আসল টোকেনটি পুরোটা থাকবে)
 OTP_GROUP_ID = -1003786953166
-
 
 POLL_INTERVAL  = 5    # seconds between polls
 
