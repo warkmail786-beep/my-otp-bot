@@ -40,7 +40,7 @@ PANELS = [
         "url":      "http://168.119.13.175/ints/login",
         "username": "Rahul_123",
         "password": "112233",
-    # },
+    },
 ]
 
 # ─── Number-bot DB (read-only) ────────────────────────────────────────────────
