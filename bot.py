@@ -36,10 +36,10 @@ PANELS = [
         "username": "mubeenawan6688",
         "password": "muneer123",
     },
-    # {
-    #     "url":      "https://panel2.example.com/api",
-    #     "username": "user2",
-    #     "password": "pass2",
+    {
+        "url":      "http://168.119.13.175/ints/login",
+        "username": "Rahul_123",
+        "password": "112233",
     # },
 ]
 
